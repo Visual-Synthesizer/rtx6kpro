@@ -10,6 +10,16 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-11](2026-12/2026-12-11.md) | dal_ai_llama reported that on 2x RTX PRO 6000 96GB, TP2, 128GB RAM, Gen5 x16, P2P/ReBAR, DeepSeek V4 |
+| [2026-12-10](2026-12/2026-12-10.md) | On DGX Station GB300 OpenBMC build S4290011T0.i08, ebfio reports vsloshd is static-only: adding an R |
+| [2026-12-09](2026-12/2026-12-09.md) | BoxTops4Coochie released TP3 recipe tp3-20261208: reported prefill ~64k tok/s at 450 W and 72–73k at |
+| [2026-12-08](2026-12/2026-12-08.md) | Production C64 gb202 core on 4x RTX PRO 6000 Max-Q at 325 W: 72k requests, p50 TTFT 1.2 s, p95 28.7  |
+| [2026-12-07](2026-12/2026-12-07.md) | WARMIND-Qwen4-35B-A3B-DUO v3 TP2 released to Hugging Face for 2x RTX PRO 6000 Blackwell 96 GiB SM120 |
+| [2026-12-06](2026-12/2026-12-06.md) | Brandonmusic's TP4 NVFP4 Kimi-K3.1-Pro POC on 4x RTX PRO 6000 Blackwell, 503 GiB DDR5 and one Gen5 N |
+| [2026-12-05](2026-12/2026-12-05.md) | WARMIND Qwen3.8-Flash-Next DUO FLARE gb202 exports are published for SM120 tp1/tp2/tp4, built on Qwe |
+| [2026-12-04](2026-12/2026-12-04.md) | Two RTX PRO 6000 Blackwell cards failed identically during a b12x FLARE export (hyperflare-recipes m |
+| [2026-12-03](2026-12/2026-12-03.md) | X1 traced a pipelined-prefill deadlock in hyperflare-recipes/hyperflare_recipes/recipes/qwen38/decod |
+| [2026-12-02](2026-12/2026-12-02.md) | luke described Ergo as a 1.1T-parameter MoE with 55B active parameters: 64 layers, 262,144-token voc |
 | [2026-12-01](2026-12/2026-12-01.md) | DeepSeek V4.1 Flash 1017 TP4 on 4x DGX Spark gb10 was reported at 8.6K-11.5K tok/s prefill from 8K t |
 | [2026-11-30](2026-11/2026-11-30.md) | Reneil's 1 h pass on gb202-preview e4ce7ebb, image release-d17efdd, 4x RTX PRO 6000 at 450 W, RO=1,  |
 | [2026-11-29](2026-11/2026-11-29.md) | JCartu released WARMIND Qwen3.8-Flash-Next in NVFP4 and CSF, with Flare v0.4.1 gb202/CSF cores for T |
