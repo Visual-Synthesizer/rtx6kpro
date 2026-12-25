@@ -10,6 +10,19 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-25](2026-12/2026-12-25.md) | el8 announced uploading original-el8/GLM-5.4-NVFP4-FLARE gb300 branch (MIT): 754B/106 effective laye |
+| [2026-12-24](2026-12/2026-12-24.md) | JCartu reported IsoIndex commit 0d1c233 cut DSA64 runtime 24-36% on RTX 5090 and RTX PRO 6000 and be |
+| [2026-12-23](2026-12/2026-12-23.md) | Audited SWE-bench Verified rerun with DeepSeek-V4.1-Flash-1214 and WARMIND-1214 DUO v3.5: 60 officia |
+| [2026-12-22](2026-12/2026-12-22.md) | Hugh released ds41-1214-sm89-sm121-v2 for DeepSeek-V4.1-Flash-1214. Reported SM89 8×RTX 4090 D TP8 3 |
+| [2026-12-21](2026-12/2026-12-21.md) | WARMIND-1214 DUO CSF v3.0 (jcartu/WARMIND-1214-DUO-FLARE-gb202) released on Flare v0.7.7 as a 489.2G |
+| [2026-12-20](2026-12/2026-12-20.md) | WARMIND NemoChonk-Flash 422B (24B active, 1M context, Pixtral vision) released for 4x96GB. Online MX |
+| [2026-12-18](2026-12/2026-12-18.md) | JCartu published WARMIND-1214 DUO CSF v2.1: one Ed25519-signed742.4GiB core packing five4x/3x96GB de |
+| [2026-12-17](2026-12/2026-12-17.md) | WARMIND-1214-DUO-FLARE-gb202 v2.0 released on Flare v0.7.5 as one signed 481.22 GiB unified tp4+tp3  |
+| [2026-12-16](2026-12/2026-12-16.md) | Sentdex reported DSV41F-1017 switches wedging under TP4 Gen5 while TP3 Gen5 and TP4 Gen4 worked, and |
+| [2026-12-15](2026-12/2026-12-15.md) | A Hugging Face repository is available for DeepSeek-V4.1-Flash-1214; deepseek-flash is served by Dee |
+| [2026-12-14](2026-12/2026-12-14.md) | WARMIND-1017 1.4 DUO CSF ('Duo Squared') released as a 482 GiB download for 4x and 3x RTX PRO 6000 v |
+| [2026-12-13](2026-12/2026-12-13.md) | Flare commit 1204b6d1 on Ubuntu 6.8/Proxmox with 2x RTX PRO 6000 96GB stalled registering a 189.84Gi |
+| [2026-12-12](2026-12/2026-12-12.md) | Gradient Dissent released derpk31duo, supporting Kimi K3 inference across two DGX stations. The rele |
 | [2026-12-11](2026-12/2026-12-11.md) | dal_ai_llama reported that on 2x RTX PRO 6000 96GB, TP2, 128GB RAM, Gen5 x16, P2P/ReBAR, DeepSeek V4 |
 | [2026-12-10](2026-12/2026-12-10.md) | On DGX Station GB300 OpenBMC build S4290011T0.i08, ebfio reports vsloshd is static-only: adding an R |
 | [2026-12-09](2026-12/2026-12-09.md) | BoxTops4Coochie released TP3 recipe tp3-20261208: reported prefill ~64k tok/s at 450 W and 72–73k at |
