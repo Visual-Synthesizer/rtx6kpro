@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-27](2026-12/2026-12-27.md) | WARMIND-1214 v4.1 BVT33 PAIR8K DUO (gb10-tp2-202612270247) is released for 2× DGX Spark (gb10/sm_121 |
 | [2026-12-26](2026-12/2026-12-26.md) | JCartu released WARMIND-GLM-5.4-DUO: Flagship (1M+ KV, vision/video, C16, ~3.25 bpw, four 96GB RTX P |
 | [2026-12-25](2026-12/2026-12-25.md) | el8 announced uploading original-el8/GLM-5.4-NVFP4-FLARE gb300 branch (MIT): 754B/106 effective laye |
 | [2026-12-24](2026-12/2026-12-24.md) | JCartu reported IsoIndex commit 0d1c233 cut DSA64 runtime 24-36% on RTX 5090 and RTX PRO 6000 and be |
