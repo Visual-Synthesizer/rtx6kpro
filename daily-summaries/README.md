@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-31](2026-12/2026-12-31.md) | JCartu announces the final Warmind release, WARMIND-GLM-5.4-DUO v4.0 for 4x96 GB RTX PRO 6000 Blackw |
 | [2026-12-30](2026-12/2026-12-30.md) | JCartu reports a paired battery on the same 4x96 GB rig for GLM-5.4 3.30bpw core with FP8 KV: WARMIN |
 | [2026-12-29](2026-12/2026-12-29.md) | original-el8 published Muse-Glimmer-1.5-30B-NVFP4-MXFP8-QAD at step-00010590 (361.6M QAD tokens), 20 |
 | [2026-12-28](2026-12/2026-12-28.md) | procr measured RTX PRO 6000 workstation-card power spikes to about 650 W under Flare despite a 400 W |
