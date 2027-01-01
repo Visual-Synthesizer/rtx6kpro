@@ -10,6 +10,12 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2027-01-01](2027-01/2027-01-01.md) | D-Rock released GLM-5.4 BVT4.1 Hybrid E4M3 3.30bpw for TP4 RTX6K/Spark; release notes report 93.38%  |
+| [2026-12-31](2026-12/2026-12-31.md) | JCartu announces the final Warmind release, WARMIND-GLM-5.4-DUO v4.0 for 4x96 GB RTX PRO 6000 Blackw |
+| [2026-12-30](2026-12/2026-12-30.md) | JCartu reports a paired battery on the same 4x96 GB rig for GLM-5.4 3.30bpw core with FP8 KV: WARMIN |
+| [2026-12-29](2026-12/2026-12-29.md) | original-el8 published Muse-Glimmer-1.5-30B-NVFP4-MXFP8-QAD at step-00010590 (361.6M QAD tokens), 20 |
+| [2026-12-28](2026-12/2026-12-28.md) | procr measured RTX PRO 6000 workstation-card power spikes to about 650 W under Flare despite a 400 W |
+| [2026-12-27](2026-12/2026-12-27.md) | WARMIND-1214 v4.1 BVT33 PAIR8K DUO (gb10-tp2-202612270247) is released for 2× DGX Spark (gb10/sm_121 |
 | [2026-12-26](2026-12/2026-12-26.md) | JCartu released WARMIND-GLM-5.4-DUO: Flagship (1M+ KV, vision/video, C16, ~3.25 bpw, four 96GB RTX P |
 | [2026-12-25](2026-12/2026-12-25.md) | el8 announced uploading original-el8/GLM-5.4-NVFP4-FLARE gb300 branch (MIT): 754B/106 effective laye |
 | [2026-12-24](2026-12/2026-12-24.md) | JCartu reported IsoIndex commit 0d1c233 cut DSA64 runtime 24-36% on RTX 5090 and RTX PRO 6000 and be |
